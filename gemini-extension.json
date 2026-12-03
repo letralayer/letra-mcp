@@ -1,0 +1,11 @@
+{
+  "name": "letra",
+  "version": "1.0.0",
+  "description": "Your own writing voice in the AI apps you write with. Letra writes posts, newsletters and replies that sound like you, and learns as you edit.",
+  "mcpServers": {
+    "letra": {
+      "httpUrl": "https://letra.link/mcp"
+    }
+  },
+  "contextFileName": "skills/letra/SKILL.md"
+}
