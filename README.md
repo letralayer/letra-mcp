@@ -1,5 +1,7 @@
 # Letra MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-letralayer-letra-mcp-2263220f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-letralayer-letra-mcp-2263220f)
+
 Your own writing voice in the AI apps you write with. Ask for a post, a newsletter, a thread or a reply, and the draft comes back sounding like you instead of like the model behind your app. Change it, and Letra learns from the edit.
 
 Letra Layer is the writing layer for AI. This is its remote MCP server.
