@@ -1,0 +1,23 @@
+{
+  "name": "letra",
+  "displayName": "Letra",
+  "version": "1.1.0",
+  "description": "Your own writing voice in the AI apps you write with. Letra writes posts, newsletters and replies that sound like you, and learns as you edit.",
+  "author": {
+    "name": "Piik Labs AB",
+    "email": "support@letralayer.com",
+    "url": "https://letralayer.com"
+  },
+  "homepage": "https://letralayer.com/integrations",
+  "repository": "https://github.com/letralayer/letra-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["writing", "voice", "content", "newsletter", "linkedin", "mcp"],
+  "skills": ["./skills/letra"],
+  "mcpServers": {
+    "letra": {
+      "type": "http",
+      "url": "https://letra.link/mcp"
+    }
+  }
+}

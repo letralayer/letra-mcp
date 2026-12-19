@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "letra",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Your own writing voice in the AI apps you write with. Letra writes posts, newsletters and replies that sound like you, and learns as you edit.",
   "author": {
     "name": "Piik Labs AB",
@@ -10,5 +10,14 @@
   "homepage": "https://letralayer.com/integrations",
   "repository": "https://github.com/letralayer/letra-mcp",
   "license": "MIT",
-  "keywords": ["writing", "voice", "content", "newsletter", "linkedin", "mcp"]
+  "keywords": ["writing", "voice", "content", "newsletter", "linkedin", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "letra": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
 }

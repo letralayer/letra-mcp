@@ -1,7 +1,7 @@
 ---
 name: letra
 description: Write in a person's own voice with Letra's MCP server. Use when the user asks for a post, thread, newsletter, article, reply or carousel that sounds like them, wants their own text to sound like them, wants one text adapted for several channels, wants a draft checked for robotic patterns, or wants to set up their writing voice (Letra ID).
-version: 1.0.0
+version: 1.1.0
 license: MIT
 homepage: https://letralayer.com
 clawdis:
